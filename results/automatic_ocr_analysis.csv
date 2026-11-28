@@ -1,8 +1,8 @@
 Metric,Result
 Images Processed,10.0
-Plate Detections,12.0
+Plate Detections,10.0
 Nonempty OCR Predictions,10.0
-Empty OCR Predictions,2.0
-Text Extraction Rate (%),83.33
-Average Detection Confidence (%),63.78
-Average OCR Confidence (%),61.36
+Empty OCR Predictions,0.0
+Text Extraction Rate (%),100.0
+Average Detection Confidence (%),79.72
+Average OCR Confidence (%),72.31
