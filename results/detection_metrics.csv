@@ -1,0 +1,7 @@
+metric,target,achieved
+mAP50,0.70,0.968
+precision,,0.988
+recall,,0.940
+mAP50-95,,0.687
+OCR_exact_match,0.80,not measured
+usable_vehicle_frame_rate,0.70,not measured
