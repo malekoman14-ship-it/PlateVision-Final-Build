@@ -7,4 +7,4 @@
 | ChatGPT | Portable inference notebook | Used upload-based model and image workflow |
 | ChatGPT | Interpret detection metrics | Distinguished mAP from OCR accuracy |
 | ChatGPT | Diagnose OCR failures | Identified empty and incomplete readings; proposed experiments, not verified |
-| ChatGPT | Notebook instructions | Drafted Markdown upload and run instructions |
+| ChatGPT | Notebook instructions | Markdown upload and run instructions |
