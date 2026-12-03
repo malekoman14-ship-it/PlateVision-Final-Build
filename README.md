@@ -46,7 +46,6 @@ Portable upload-based demo avoids retraining and personal Drive dependency. Vide
 ## Documentation
 - [Dependencies](requirements.txt)
 - [AI usage log (review draft)](docs/AI_usage_log.md)
-- [Demo script](docs/Demo_script.md)
 - [Detector metrics](results/detection_metrics.csv)
 - [Automatic OCR summary](results/automatic_ocr_analysis.csv)
 
