@@ -13,20 +13,21 @@ ITAI 1378 Computer Vision and AI | Team proof of concept
 Recognize license plates in permitted security-camera images and video. YOLOv8 detects plate candidates, OpenCV crops and enlarges them, and EasyOCR reads text. Outputs include annotated images, sampled video and CSV predictions with confidence scores and video timestamps.
 
 ## Run in Google Colab
-1. Open the [final demo notebook](https://colab.research.google.com/github/malekoman14-ship-it/PlateVision-Final-Build/blob/main/notebooks/PlateVision_Final_Demo_1.ipynb).
+1. Open the [final demo notebook](https://colab.research.google.com/github/malekoman14-ship-it/PlateVision-Final-Build/blob/main/notebooks/PlateVision_Final_Demo_1-2.ipynb).
 2. Download [best.pt](models/best.pt), the [10 original images](demo_samples/Orignal%20images), and the [sample input video](https://github.com/malekoman14-ship-it/PlateVision-Final-Build/releases/download/v1.0/sample.mp4) (184 MB).
 3. Select a GPU runtime if available. Start fresh and run Sections 1–4 in order, uploading the model and images when prompted.
 4. In Section 5, leave RUN_VIDEO=True and upload sample.mp4. Sections 6–7 summarize image OCR and export the ZIP.
 5. No personal Google Drive or manual labels are needed for inference. For retraining, use the [training notebook](notebooks/Training_and_Evaluation.ipynb) with the dataset ZIP in your own Drive.
 
 ## Sample video
+The release provides a test input; use the matching original clip for reproducing the latest committed results. The processed output is not an original input.
 [Published release v1.0](https://github.com/malekoman14-ship-it/PlateVision-Final-Build/releases/tag/v1.0) | [Download sample.mp4](https://github.com/malekoman14-ship-it/PlateVision-Final-Build/releases/download/v1.0/sample.mp4) | [Processed output video](results/video_demo.mp4)
 
 ## Dataset
 [License plate detection dataset (10,125 images)](https://www.kaggle.com/datasets/barkataliarbab/license-plate-detection-dataset-10125-images). Reported split: 7,057 train, 2,048 validation, 1,020 test. Confirm attribution and redistribution terms before publishing assets.
 
 ## Results
-The currently committed [image predictions](results/predictions.csv) contain 12 candidate detections across 10 images, with 10 nonempty OCR readings and 2 empty readings (83.33% extraction). The committed [OCR summary](results/automatic_ocr_analysis.csv) reports mean detection confidence 63.78% and mean OCR confidence 61.44%. Nonempty readings may be incorrect or incomplete. The committed [video predictions](results/video_predictions.csv) contain 90 sampled timestamps, all marked no_detection; no successful video reading is established by this CSV. Treat this as a failure case or replace the video outputs with a verified successful run. Repeated frames are not unique vehicles.
+The currently committed [image predictions](results/predictions.csv) contain 12 candidate detections across 10 images, with 10 nonempty OCR readings and 2 empty readings (83.33% extraction). The committed [OCR summary](results/automatic_ocr_analysis.csv) reports mean detection confidence 63.78% and mean OCR confidence 61.44%. Nonempty readings may be incorrect or incomplete. The committed [video predictions](results/video_predictions.csv) contain 117 candidate detections across 90 sampled timestamps, with 114 nonempty OCR readings (97.44% extraction). 26 readings are TEXAS rather than a registration number. Extraction is not exact-match accuracy. Repeated frames are not unique vehicles.
 
 | Metric | Blueprint target | Reported result |
 |---|---:|---:|
@@ -52,5 +53,5 @@ Portable upload-based demo avoids retraining and personal Drive dependency. Vide
 ## Submission status
 - Uploaded: trained model, both notebooks, ten original images, input video release, processed video, prediction CSVs, dependencies, AI log draft and [final presentation PDF](docs/PlateVision%20Final.pdf).
 - Remaining: export and upload the ten annotated JPGs from the same run as the committed CSVs; record and link a 3–5 minute narrated demonstration showing a success and a failure; review the AI usage log with the team.
-- Reconcile the presentation, notebook outputs and CSVs before submission. Verify the video results with a fresh run; the current video CSV contains no detections. Do not claim exact-match OCR accuracy without independent labels.
+- Reconcile the presentation, notebook outputs and CSVs before submission. Verify that the original input video matches the committed processed video and CSV; the release currently contains the earlier sample and its correspondence has not been verified. Do not claim exact-match OCR accuracy without independent labels.
 
