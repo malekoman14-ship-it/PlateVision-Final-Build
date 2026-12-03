@@ -14,7 +14,7 @@ Recognize license plates in permitted security-camera images and video. YOLOv8 d
 
 ## Run in Google Colab
 1. Open the [final demo notebook](https://colab.research.google.com/github/malekoman14-ship-it/PlateVision-Final-Build/blob/main/notebooks/PlateVision_Final_Demo_1-2.ipynb).
-2. Download [best.pt](models/best.pt), the [10 original images](demo_samples/Orignal%20images), and the [short original input video](demo_samples/VIDEO-2026-12-03-10-35-01.mp4). The older 184 MB sample is also available in Releases.
+2. Download [best.pt](models/best.pt), the [10 original images](demo_samples/Orignal%20images), and the [short original input video](demo_samples/VIDEO-2026-12-03-10-35-01.mp4).
 3. Select a GPU runtime if available. Start fresh and run Sections 1–4 in order, uploading the model and images when prompted.
 4. In Section 5, leave RUN_VIDEO=True and upload the short original MP4. Sections 6–7 summarize image OCR and export the ZIP.
 5. No personal Google Drive or manual labels are needed for inference. For retraining, use the [training notebook](notebooks/Training_and_Evaluation.ipynb) with the dataset ZIP in your own Drive.
