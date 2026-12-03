@@ -56,7 +56,7 @@ Portable upload-based demo avoids retraining and personal Drive dependency. Vide
 - [Automatic OCR summary](results/automatic_ocr_analysis.csv)
 
 ## Submission status
-- Uploaded: trained model, both notebooks, ten original images, ten annotated images in [results](results), short input video, input video release, processed video, prediction CSVs, dependencies, AI usage log  and [Final Presentation PDF](docs/presentation.pdf).
+- Uploaded: trained model, both notebooks, ten original images, ten annotated images in [results](results), short input video, processed video, prediction CSVs, dependencies, AI usage log  and [Final Presentation PDF](docs/presentation.pdf).
 - Remaining: verify the ten annotated JPGs correspond to the committed CSVs; record and link a 3–5 minute narrated demonstration showing a success and a failure; review the AI usage log with the team.
 - Reconcile the presentation, notebook outputs and CSVs before submission. Verify that the original input video matches the committed processed video and CSV; the short original clip is now uploaded but its correspondence has not been independently verified. Do not claim exact-match OCR accuracy without independent labels.
 
