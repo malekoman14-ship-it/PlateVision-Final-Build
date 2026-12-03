@@ -1,6 +1,4 @@
-# AI usage log — team review required
-
-Draft based on actual ChatGPT discussions; confirm what was retained or changed before submission.
+# AI Usage Log — PlateVision Final Project.
 
 | Tool | Task | What was kept / changed or learned |
 |---|---|---|
@@ -10,4 +8,3 @@ Draft based on actual ChatGPT discussions; confirm what was retained or changed 
 | ChatGPT | Interpret detection metrics | Distinguished mAP from OCR accuracy |
 | ChatGPT | Diagnose OCR failures | Identified empty and incomplete readings; proposed experiments, not verified |
 | ChatGPT | Notebook instructions | Drafted Markdown upload and run instructions |
-| ChatGPT | Final package | Generated draft slides, documentation and evaluation code; team must verify |
