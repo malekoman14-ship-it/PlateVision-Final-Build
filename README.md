@@ -14,13 +14,13 @@ Recognize license plates in permitted security-camera images and video. YOLOv8 d
 
 ## Run in Google Colab
 1. Open the [final demo notebook](https://colab.research.google.com/github/malekoman14-ship-it/PlateVision-Final-Build/blob/main/notebooks/PlateVision_Final_Demo_1-2.ipynb).
-2. Download [best.pt](models/best.pt), the [10 original images](demo_samples/Orignal%20images), and the [sample input video](https://github.com/malekoman14-ship-it/PlateVision-Final-Build/releases/download/v1.0/sample.mp4) (184 MB).
+2. Download [best.pt](models/best.pt), the [10 original images](demo_samples/Orignal%20images), and the [short original input video](demo_samples/VIDEO-2026-12-03-10-35-01.mp4). The older 184 MB sample is also available in Releases.
 3. Select a GPU runtime if available. Start fresh and run Sections 1–4 in order, uploading the model and images when prompted.
-4. In Section 5, leave RUN_VIDEO=True and upload sample.mp4. Sections 6–7 summarize image OCR and export the ZIP.
+4. In Section 5, leave RUN_VIDEO=True and upload the short original MP4. Sections 6–7 summarize image OCR and export the ZIP.
 5. No personal Google Drive or manual labels are needed for inference. For retraining, use the [training notebook](notebooks/Training_and_Evaluation.ipynb) with the dataset ZIP in your own Drive.
 
 ## Sample video
-The release provides a test input; use the matching original clip for reproducing the latest committed results. The processed output is not an original input.
+[Short original input video](demo_samples/VIDEO-2026-12-03-10-35-01.mp4) is available in the repository. The older release provides an alternative test input. Confirm the short clip matches the latest saved outputs when reproducing results.
 [Published release v1.0](https://github.com/malekoman14-ship-it/PlateVision-Final-Build/releases/tag/v1.0) | [Download sample.mp4](https://github.com/malekoman14-ship-it/PlateVision-Final-Build/releases/download/v1.0/sample.mp4) | [Processed output video](results/video_demo.mp4)
 
 ## Dataset
@@ -51,7 +51,7 @@ Portable upload-based demo avoids retraining and personal Drive dependency. Vide
 - [Automatic OCR summary](results/automatic_ocr_analysis.csv)
 
 ## Submission status
-- Uploaded: trained model, both notebooks, ten original images, input video release, processed video, prediction CSVs, dependencies, AI log draft and [final presentation PDF](docs/PlateVision%20Final.pdf).
-- Remaining: export and upload the ten annotated JPGs from the same run as the committed CSVs; record and link a 3–5 minute narrated demonstration showing a success and a failure; review the AI usage log with the team.
-- Reconcile the presentation, notebook outputs and CSVs before submission. Verify that the original input video matches the committed processed video and CSV; the release currently contains the earlier sample and its correspondence has not been verified. Do not claim exact-match OCR accuracy without independent labels.
+- Uploaded: trained model, both notebooks, ten original images, ten annotated images in [results](results), short input video, input video release, processed video, prediction CSVs, dependencies, AI log draft and [final presentation PDF](docs/PlateVision%20Final.pdf).
+- Remaining: verify the ten annotated JPGs correspond to the committed CSVs; record and link a 3–5 minute narrated demonstration showing a success and a failure; review the AI usage log with the team.
+- Reconcile the presentation, notebook outputs and CSVs before submission. Verify that the original input video matches the committed processed video and CSV; the short original clip is now uploaded but its correspondence has not been independently verified. Do not claim exact-match OCR accuracy without independent labels.
 
