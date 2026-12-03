@@ -19,9 +19,15 @@ Recognize license plates in permitted security-camera images and video. YOLOv8 d
 4. In Section 5, leave RUN_VIDEO=True and upload the short original MP4. Sections 6–7 summarize image OCR and export the ZIP.
 5. No personal Google Drive or manual labels are needed for inference. For retraining, use the [training notebook](notebooks/Training_and_Evaluation.ipynb) with the dataset ZIP in your own Drive.
 
-## Sample video
-[Short original input video](demo_samples/VIDEO-2026-12-03-10-35-01.mp4) is available in the repository. The older release provides an alternative test input. Confirm the short clip matches the latest saved outputs when reproducing results.
-[Published release v1.0](https://github.com/malekoman14-ship-it/PlateVision-Final-Build/releases/tag/v1.0) | [Download sample.mp4](https://github.com/malekoman14-ship-it/PlateVision-Final-Build/releases/download/v1.0/sample.mp4) | [Processed output video](results/video_demo.mp4)
+## Video Demonstration
+
+- [Original Input Video](demo_samples/VIDEO-2026-12-03-10-35-01.mp4)
+- [Processed Output Video](results/video_demo.mp4)
+- [Video Prediction Results](results/video_predictions.csv)
+
+The original video can be uploaded to Section 5
+of the Colab notebook to test license plate
+detection and OCR.
 
 ## Dataset
 [License plate detection dataset (10,125 images)](https://www.kaggle.com/datasets/barkataliarbab/license-plate-detection-dataset-10125-images). Reported split: 7,057 train, 2,048 validation, 1,020 test. Confirm attribution and redistribution terms before publishing assets.
